@@ -1,1 +1,1 @@
-Тут примеры автотестов на playwright (ts/js), cypres (ts/js), pytest (python)
+Тут примеры автотестов на playwright (ts/js), pytest (python), jest (ts, rtl)
